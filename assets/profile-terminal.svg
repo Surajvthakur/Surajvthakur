@@ -172,7 +172,7 @@
   <text x="322" y="274" class="key-alt">Repos</text><text x="418" y="274" class="sep">:</text><text x="434" y="274" class="val">38 original  (39 public)</text>
   <text x="322" y="296" class="key-alt">Community</text><text x="418" y="296" class="sep">:</text><text x="434" y="296" class="val">6 stars · 0 forks · 3 followers</text>
   <text x="322" y="318" class="key-alt">Top Langs</text><text x="418" y="318" class="sep">:</text><text x="434" y="318" class="val">Python · Jupyter · TS · JS</text>
-  <text x="322" y="340" class="key-alt">Activity</text><text x="418" y="340" class="sep">:</text><text x="434" y="340" class="val">501 contribs (1y) · 23 PRs · 1 issues</text>
+  <text x="322" y="340" class="key-alt">Activity</text><text x="418" y="340" class="sep">:</text><text x="434" y="340" class="val">514 contribs (1y) · 23 PRs · 1 issues</text>
 
   <!-- Palette bar + updated stamp -->
   <rect x="322" y="352" width="22" height="12" rx="3" fill="#f7768e"/>
