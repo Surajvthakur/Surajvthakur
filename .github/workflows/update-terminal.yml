@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - ".github/scripts/generate_terminal_svg.py"
+      - ".github/scripts/fish_loop_frames.json"
       - ".github/workflows/update-terminal.yml"
   workflow_dispatch:
 

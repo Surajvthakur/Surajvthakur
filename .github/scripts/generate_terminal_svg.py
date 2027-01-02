@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Generate a theme-adaptive (light/dark) neofetch-style GitHub profile SVG.
 
-Uses only the Python standard library so it runs fast in GitHub Actions with
-zero third-party dependencies. Reads GITHUB_TOKEN (optional) and
-GITHUB_USERNAME from the environment.
+Embeds the animated "Fish Loop" ASCII art by CameronFoxly (via CSS @keyframes
+with zero JavaScript or foreignObject) alongside live GitHub stats. Uses only
+the Python standard library so it runs fast in GitHub Actions with zero
+third-party dependencies.
 """
 
 from __future__ import annotations
@@ -21,11 +22,27 @@ from collections import Counter
 
 DEFAULT_USERNAME = "Surajvthakur"
 DEFAULT_OUTPUT = pathlib.Path("assets/profile-terminal.svg")
+FISH_FRAMES_PATH = pathlib.Path(__file__).with_name("fish_loop_frames.json")
 
 LANG_SHORT = {
     "Jupyter Notebook": "Jupyter",
     "JavaScript": "JS",
     "TypeScript": "TS",
+}
+
+LIGHT_COLOR_MAP = {
+    "#30f2f2": "#008b8b",
+    "#61f2c2": "#0d9488",
+    "#91f291": "#16a34a",
+    "#c2f261": "#65a30d",
+    "#ccff33": "#4d7c0f",
+    "#f2f230": "#ca8a04",
+    "#9ef01a": "#4d7c0f",
+    "#70e000": "#15803d",
+    "#38b000": "#166534",
+    "#008000": "#166534",
+    "#007200": "#14532d",
+    "#006400": "#052e16",
 }
 
 
@@ -147,6 +164,70 @@ def esc(text: str, max_len: int = 48) -> str:
     return html.escape(text, quote=True)
 
 
+def build_fish_svg() -> tuple[str, str, str]:
+    """Return (light_css, dark_css, frames_markup) for the animated Fish Loop."""
+    data = json.loads(FISH_FRAMES_PATH.read_text(encoding="utf-8"))
+    colors: list[str] = data["colors"]
+    frames: list[dict] = data["frames"]
+    n_frames = len(frames)
+    total_ms = sum(int(f.get("duration", 100)) for f in frames)
+    total_s = total_ms / 1000.0
+    frame_pct = 100.0 / n_frames
+
+    # Fit 50x28 grid cleanly inside left panel (x: 1..296, y: 40..286)
+    cell_w = 5.0
+    cell_h = 8.0
+    grid_w = data["width"] * cell_w
+    grid_h = data["height"] * cell_h
+    x0 = 1.0 + (295.0 - grid_w) / 2.0
+    y0 = 46.0 + (240.0 - grid_h) / 2.0 + 7.0  # +baseline offset
+
+    light_rules = [
+        f".fc{i} {{ fill: {LIGHT_COLOR_MAP.get(c, c)}; }}"
+        for i, c in enumerate(colors)
+    ]
+    dark_rules = [
+        f".fc{i} {{ fill: {c}; }}"
+        for i, c in enumerate(colors)
+    ]
+
+    delay_rules = []
+    frame_groups = []
+    elapsed_ms = 0
+    for idx, frame in enumerate(frames):
+        delay_s = elapsed_ms / 1000.0
+        elapsed_ms += int(frame.get("duration", 100))
+        delay_rules.append(f".ff{idx} {{ animation-delay: {delay_s:.2f}s; }}")
+        elems = []
+        for y, x, ci, text in frame["runs"]:
+            px = x0 + x * cell_w
+            py = y0 + y * cell_h
+            safe = html.escape(text, quote=False)
+            elems.append(f'<text x="{px:.1f}" y="{py:.1f}" class="fc{ci}">{safe}</text>')
+        frame_groups.append(f'    <g class="fish-f ff{idx}">{"".join(elems)}</g>')
+
+    light_css = (
+        f"    .fish-text text {{ font-size: 8.2px; font-weight: 700; }}\n"
+        f"    .fish-f {{ opacity: 0; animation: fish-show {total_s:.2f}s steps(1, end) infinite; }}\n"
+        f"    .ff0 {{ opacity: 1; }}\n"
+        f"    @keyframes fish-show {{\n"
+        f"      0% {{ opacity: 1; }}\n"
+        f"      {frame_pct:.4f}% {{ opacity: 0; }}\n"
+        f"      100% {{ opacity: 0; }}\n"
+        f"    }}\n"
+        f"    @media (prefers-reduced-motion: reduce) {{\n"
+        f"      .fish-f {{ animation: none; opacity: 0; }}\n"
+        f"      .ff0 {{ opacity: 1; }}\n"
+        f"    }}\n"
+        + "\n".join(f"    {r}" for r in delay_rules)
+        + "\n"
+        + "\n".join(f"    {r}" for r in light_rules)
+    )
+    dark_css = "\n".join(f"      {r}" for r in dark_rules)
+    markup = "\n".join(frame_groups)
+    return light_css, dark_css, markup
+
+
 def build_svg(stats: dict) -> str:
     username = esc(stats["username"], 30)
     uptime = esc(stats["uptime"])
@@ -165,6 +246,7 @@ def build_svg(stats: dict) -> str:
         activity_value = esc("Building GenAI, 3D & terminal tools")
 
     updated = esc(stats["updated_date"], 20)
+    fish_light_css, fish_dark_css, fish_markup = build_fish_svg()
 
     profile_rows = [
         ("Role", "AI &amp; Full-Stack Engineer"),
@@ -223,7 +305,8 @@ def build_svg(stats: dict) -> str:
     )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 392" width="880" height="392" role="img" aria-label="{username} terminal profile card">
-  <title>{username} — AI &amp; Full-Stack Engineer Terminal Card</title>
+  <title>{username} — AI &amp; Full-Stack Engineer Terminal Card (Fish Loop ASCII art by CameronFoxly)</title>
+  <!-- ASCII art credit: "Fish Loop" by CameronFoxly (https://ascii-motion.app/community/project/424d1127-7ab4-449a-ac73-a543524a4141) -->
   <style>
     .bg {{ fill: #f6f8fa; stroke: #d0d7de; stroke-width: 1.5; }}
     .chrome {{ fill: #eaeef2; }}
@@ -242,12 +325,7 @@ def build_svg(stats: dict) -> str:
     .badge-txt {{ fill: #1a7f37; font-size: 11px; font-weight: 700; }}
     .handle {{ fill: #1f2328; font-size: 15px; font-weight: 700; }}
     .subhandle {{ fill: #57606a; font-size: 12px; }}
-    .edge {{ stroke: #0969da; stroke-width: 1.6; opacity: 0.55; }}
-    .edge-alt {{ stroke: #8250df; stroke-width: 1.4; opacity: 0.45; }}
-    .node-fill {{ fill: #0969da; }}
-    .node-alt {{ fill: #8250df; }}
-    .node-core {{ fill: #00bfff; stroke: #0969da; stroke-width: 2; }}
-    .ring {{ fill: none; stroke: #0969da; stroke-width: 1; stroke-dasharray: 4 5; opacity: 0.45; }}
+{fish_light_css}
 
     @media (prefers-color-scheme: dark) {{
       .bg {{ fill: #0d1117; stroke: #30363d; }}
@@ -267,12 +345,7 @@ def build_svg(stats: dict) -> str:
       .badge-txt {{ fill: #3fb950; }}
       .handle {{ fill: #f0f6fc; }}
       .subhandle {{ fill: #8b949e; }}
-      .edge {{ stroke: #00bfff; opacity: 0.65; }}
-      .edge-alt {{ stroke: #bb9af7; opacity: 0.55; }}
-      .node-fill {{ fill: #00bfff; }}
-      .node-alt {{ fill: #bb9af7; }}
-      .node-core {{ fill: #58a6ff; stroke: #00bfff; }}
-      .ring {{ stroke: #00bfff; opacity: 0.4; }}
+{fish_dark_css}
     }}
 
     text {{
@@ -283,6 +356,9 @@ def build_svg(stats: dict) -> str:
   <defs>
     <clipPath id="window-clip">
       <rect x="1" y="1" width="878" height="390" rx="12"/>
+    </clipPath>
+    <clipPath id="fish-clip">
+      <rect x="12" y="44" width="274" height="242" rx="6"/>
     </clipPath>
   </defs>
 
@@ -299,42 +375,10 @@ def build_svg(stats: dict) -> str:
   <circle cx="64" cy="19" r="6" fill="#27c93f"/>
   <text x="440" y="23" text-anchor="middle" class="title">{username}@github: ~/profile — neofetch</text>
 
-  <!-- Left panel: geometric neural / isometric cube emblem -->
-  <circle cx="150" cy="176" r="96" class="ring"/>
-  <circle cx="150" cy="176" r="72" class="ring"/>
-
-  <!-- Outer hexagon edges -->
-  <line x1="150" y1="96" x2="219" y2="136" class="edge"/>
-  <line x1="219" y1="136" x2="219" y2="216" class="edge"/>
-  <line x1="219" y1="216" x2="150" y2="256" class="edge"/>
-  <line x1="150" y1="256" x2="81" y2="216" class="edge"/>
-  <line x1="81" y1="216" x2="81" y2="136" class="edge"/>
-  <line x1="81" y1="136" x2="150" y2="96" class="edge"/>
-
-  <!-- Isometric inner cube + neural links -->
-  <line x1="150" y1="96" x2="150" y2="176" class="edge-alt"/>
-  <line x1="219" y1="136" x2="150" y2="176" class="edge-alt"/>
-  <line x1="81" y1="136" x2="150" y2="176" class="edge-alt"/>
-  <line x1="150" y1="256" x2="150" y2="176" class="edge-alt"/>
-  <line x1="219" y1="216" x2="150" y2="176" class="edge"/>
-  <line x1="81" y1="216" x2="150" y2="176" class="edge"/>
-
-  <!-- Inner triangle cross-links -->
-  <line x1="115" y1="136" x2="185" y2="136" class="edge"/>
-  <line x1="115" y1="136" x2="150" y2="220" class="edge-alt"/>
-  <line x1="185" y1="136" x2="150" y2="220" class="edge-alt"/>
-
-  <!-- Nodes -->
-  <circle cx="150" cy="96" r="5.5" class="node-fill"/>
-  <circle cx="219" cy="136" r="5" class="node-alt"/>
-  <circle cx="219" cy="216" r="5.5" class="node-fill"/>
-  <circle cx="150" cy="256" r="5" class="node-alt"/>
-  <circle cx="81" cy="216" r="5.5" class="node-fill"/>
-  <circle cx="81" cy="136" r="5" class="node-alt"/>
-  <circle cx="115" cy="136" r="4" class="node-fill"/>
-  <circle cx="185" cy="136" r="4" class="node-fill"/>
-  <circle cx="150" cy="220" r="4" class="node-fill"/>
-  <circle cx="150" cy="176" r="10" class="node-core"/>
+  <!-- Left panel: animated Fish Loop ASCII art (19 frames, 1.9s loop) -->
+  <g class="fish-text" clip-path="url(#fish-clip)">
+{fish_markup}
+  </g>
 
   <!-- Left panel identity -->
   <text x="150" y="302" text-anchor="middle" class="handle">Suraj Thakur</text>
