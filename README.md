@@ -28,18 +28,6 @@
 
 ---
 
-## Featured Projects
-
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[WhatsApp-Chat-Analyzer](https://github.com/Surajvthakur/WhatsApp-Chat-Analyzer)** | Analyzes exported group and individual WhatsApp chats with rich visualizations, plus a **RAG-based AI system** for natural-language queries over conversation history. | `Python` `RAG` `NLP` | [Repo](https://github.com/Surajvthakur/WhatsApp-Chat-Analyzer) · [Live Demo](https://whats-app-chat-analyzer-hazel.vercel.app) |
-| **[github-analysis](https://github.com/Surajvthakur/github-analysis)** | Interactive GitHub analytics dashboard to explore user profiles, compare developers and repositories, track trending languages, and visualize network graphs. | `Next.js 16` `TypeScript` `Recharts` `vis-network` | [Repo](https://github.com/Surajvthakur/github-analysis) · [Live Demo](https://github-analysis-eight.vercel.app) |
-| **[Telegram-Bot](https://github.com/Surajvthakur/Telegram-Bot)** | Containerized AI Telegram bot backend combining **FastAPI**, **Redis** short-term conversation memory, and persistent **ChromaDB** vector storage via Docker Compose. | `Python` `FastAPI` `Redis` `ChromaDB` `Docker` | [Repo](https://github.com/Surajvthakur/Telegram-Bot) |
-| **[Point-Cloud](https://github.com/Surajvthakur/Point-Cloud)** | Real-time 3D point-cloud visualizer supporting `.ply`, `.pcd`, `.xyz`, and `.obj` files with custom **GLSL shaders**, morph targets, **MediaPipe Hands** tracking, and **Web Audio FFT** reactivity. | `Next.js 16` `React 19` `Three.js` `GLSL` | [Repo](https://github.com/Surajvthakur/Point-Cloud) · [Live Demo](https://point-cloud-smoky.vercel.app) |
-| **[GIT-TUI](https://github.com/Surajvthakur/GIT-TUI)** | Fast terminal-based Git dashboard built in **Rust** for staging, committing, and branching without leaving the command line. | `Rust` `ratatui` `git2` | [Repo](https://github.com/Surajvthakur/GIT-TUI) |
-
----
-
 ## Tech Stack
 
 | Category | Tools & Technologies |
@@ -79,6 +67,18 @@
 <p align="center">
   <img src="https://github-profile-trophy-gamma-gray.vercel.app/?username=Surajvthakur&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" alt="GitHub Trophies" />
 </p>
+
+---
+
+## Featured Projects
+
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[WhatsApp-Chat-Analyzer](https://github.com/Surajvthakur/WhatsApp-Chat-Analyzer)** | Analyzes exported group and individual WhatsApp chats with rich visualizations, plus a **RAG-based AI system** for natural-language queries over conversation history. | `Python` `RAG` `NLP` | [Repo](https://github.com/Surajvthakur/WhatsApp-Chat-Analyzer) · [Live Demo](https://whats-app-chat-analyzer-hazel.vercel.app) |
+| **[github-analysis](https://github.com/Surajvthakur/github-analysis)** | Interactive GitHub analytics dashboard to explore user profiles, compare developers and repositories, track trending languages, and visualize network graphs. | `Next.js 16` `TypeScript` `Recharts` `vis-network` | [Repo](https://github.com/Surajvthakur/github-analysis) · [Live Demo](https://github-analysis-eight.vercel.app) |
+| **[Telegram-Bot](https://github.com/Surajvthakur/Telegram-Bot)** | Containerized AI Telegram bot backend combining **FastAPI**, **Redis** short-term conversation memory, and persistent **ChromaDB** vector storage via Docker Compose. | `Python` `FastAPI` `Redis` `ChromaDB` `Docker` | [Repo](https://github.com/Surajvthakur/Telegram-Bot) |
+| **[Point-Cloud](https://github.com/Surajvthakur/Point-Cloud)** | Real-time 3D point-cloud visualizer supporting `.ply`, `.pcd`, `.xyz`, and `.obj` files with custom **GLSL shaders**, morph targets, **MediaPipe Hands** tracking, and **Web Audio FFT** reactivity. | `Next.js 16` `React 19` `Three.js` `GLSL` | [Repo](https://github.com/Surajvthakur/Point-Cloud) · [Live Demo](https://point-cloud-smoky.vercel.app) |
+| **[GIT-TUI](https://github.com/Surajvthakur/GIT-TUI)** | Fast terminal-based Git dashboard built in **Rust** for staging, committing, and branching without leaving the command line. | `Rust` `ratatui` `git2` | [Repo](https://github.com/Surajvthakur/GIT-TUI) |
 
 ---
 
