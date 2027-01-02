@@ -1,194 +1,102 @@
+<!-- Dynamic theme-adaptive terminal card (auto-updated via GitHub Actions) -->
 <p align="center">
   <a href="https://github.com/Surajvthakur">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=00BFFF&height=300&section=header&text=AI%20Engineer&fontSize=90&animation=fadeIn&fontAlignY=38&descAlignY=51&descAlign=62" alt="Header Banner"/>
+    <img src="./assets/profile-terminal.svg" alt="Suraj Thakur — Terminal Profile Card" width="100%" />
   </a>
 </p>
 
-<div align="center">
-  
+<p align="center">
   <a href="https://github.com/Surajvthakur">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&pause=1000&color=00BFFF&center=true&vCenter=true&width=500&lines=Generative+AI;Agentic+AI;Machine+Learning+Engineer;Deep+Learning+Engineer;Data+Science" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00BFFF&center=true&vCenter=true&width=520&lines=Generative+AI+%26+RAG+Systems;Agentic+AI+Workflows;Machine+Learning+%26+Deep+Learning;Full--Stack+%26+3D+Web+Apps;Rust+CLI+%26+Developer+Tools" alt="Typing Banner" />
   </a>
+</p>
 
-</div>
-
-<div align="center">
-  <br>
-  <p align="center">
-    Hello there! I'm <b>Suraj Thakur</b>, an AI Engineer passionate about building intelligent systems that solve real-world problems. 
-    <br>
-    I specialize in <b>Data Visualization</b> and <b>ML Models</b> 
-    <br>
-    My goal is to leverage AI to create impactful and innovative solutions. 🚀
-  </p>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/suraj-thakur-087b19282/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:surajvt21@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://x.com/Suraj_Thakur_21" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Surajvthakur&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+</p>
 
 ---
 
-## 🛠️ My Tech Stack
+## About Me
 
-Here are the tools and technologies I work with:
-
-<p align="center">
-
-  <!-- Languages -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="50" height="50" alt="Python"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="50" height="50" alt="C++"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="50" height="50" alt="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="50" height="50" alt="Java"/>
-
-  <!-- ML/DL -->
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="50" height="50" alt="TensorFlow"/>
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="50" height="50" alt="PyTorch"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="50" height="50" alt="Scikit-learn"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Keras_logo.svg" width="50" height="50" alt="Keras"/>
-  <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="50" height="50" alt="HuggingFace"/>
-  <img src="https://cdn.simpleicons.org/mlflow/0194E2" width="50" height="50" alt="MLflow"/>
-
-  <!-- GenAI / NLP -->
-  <img src="https://api.iconify.design/simple-icons:openai.svg?color=%23888888" width="50" height="50" alt="OpenAI"/>
-  <img src="https://cdn.simpleicons.org/langchain/444444/white" width="50" height="50" alt="LangChain"/>
-  <img src="https://cdn.simpleicons.org/meta/0467DF" width="50" height="50" alt="LLaMA"/>
-  <img src="https://avatars.githubusercontent.com/u/6412038?s=200&v=4" width="50" height="50" alt="Pinecone"/>
-
-  <!-- Visualization / Data -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="50" height="50" alt="Pandas"/>
-  <img src="https://www.vectorlogo.zone/logos/numpy/numpy-icon.svg" width="50" height="50" alt="NumPy"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Matplotlib_icon.svg" width="50" height="50" alt="Matplotlib"/>
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="50" height="50" alt="Seaborn"/>
-  <img src="https://images.plot.ly/logo/new-branding/plotly-logomark.png" width="50" height="50" alt="Plotly"/>
-  <img src="https://streamlit.io/images/brand/streamlit-mark-color.svg" width="50" height="50" alt="Streamlit"/>
-  <img src="https://cdn.simpleicons.org/plotly/3F4F75" width="50" height="50" alt="Dash"/>
-
-  <!-- Databases -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="50" height="50" alt="MySQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="50" height="50" alt="PostgreSQL"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="50" height="50" alt="MongoDB"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" width="50" height="50" alt="Redis"/>
-
-  <!-- Backend -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" width="50" height="50" alt="Spring Boot"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="50" height="50" alt="Node.js"/>
-  <img src="https://cdn.simpleicons.org/express/444444/white" width="50" height="50" alt="Express"/>
-  <img src="https://cdn.simpleicons.org/flask/444444/white" width="50" height="50" alt="Flask"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/fastapi-1.svg" width="50" height="50" alt="FastAPI"/>
-
-  <!-- Frontend -->
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="50" height="50" alt="React"/>
-  <img src="https://cdn.simpleicons.org/nextdotjs/444444/white" width="50" height="50" alt="Next.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original-wordmark.svg" width="50" height="50" alt="Bootstrap"/>
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="50" height="50" alt="Tailwind CSS"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="50" height="50" alt="HTML"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="50" height="50" alt="CSS"/>
-
-  <!-- Cloud / DevOps -->
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" width="50" height="50" alt="AWS"/>
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" width="50" height="50" alt="Google Cloud"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" width="50" height="50" alt="Docker"/>
-  <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" width="50" height="50" alt="Kubernetes"/>
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="50" height="50" alt="Git"/>
-  <img src="https://cdn.simpleicons.org/github/444444/white" width="50" height="50" alt="GitHub"/>
-
-</p>
-
+- Building **Generative AI**, **RAG pipelines**, and **Agentic AI** applications backed by **FastAPI**, **Redis**, and vector databases like **ChromaDB**.
+- Exploring interactive **data visualization**, real-time **3D WebGL / GLSL** experiences, and fast **Rust** terminal tooling.
+- Focused on turning ML models and engineering ideas into deployed, real-world products.
 
 ---
 
-<!-- ==========================================================================
-     SELF-HOST SWAP — full walkthrough in SELF-HOSTING.md
+## Featured Projects
 
-     These cards come from shared public instances that get rate-limited.
-     Deploy your own and replace the hostnames. Find every site with:
-         grep -n "SELF-HOST" README.md
-
-       1. DONE -- self-hosted at
-            github-stats-extended-frontend-nu-three.vercel.app  (env PAT_1)
-            root dir apps/backend; fork of stats-organization/github-stats-extended
-       2. github-profile-trophy-gamma-gray.vercel.app        -> env var  GITHUB_TOKEN1
-            fork ryo-ma/github-profile-trophy            (note the trailing 1)
-       3. github-readme-activity-graph-roan-eight.vercel.app -> env var  TOKEN
-            fork Ashutosh00710/github-readme-activity-graph
-
-     Each project uses a DIFFERENT env var name -- see SELF-HOSTING.md.
-     One read-only PAT covers all three. Keep it in Vercel only, never here.
-     ========================================================================== -->
-
-<!-- SELF-HOST (1): github-readme-stats -->
-## 📊 My GitHub Stats
-
-<p align="center">
-  <a href="https://github.com/Surajvthakur">
-    <img src="https://github-stats-extended-frontend-nu-three.vercel.app/api?username=Surajvthakur&show_icons=true&theme=tokyonight&icon_color=00BFFF&hide_border=true&count_private=true" alt="GitHub Stats"/>
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/Surajvthakur">
-    <img src="https://github-stats-extended-frontend-nu-three.vercel.app/api/top-langs/?username=Surajvthakur&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/Surajvthakur">
-    <img src="https://streak-stats.demolab.com?user=Surajvthakur&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-  </a>
-</p>
-
+| Project | Description | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[WhatsApp-Chat-Analyzer](https://github.com/Surajvthakur/WhatsApp-Chat-Analyzer)** | Analyzes exported group and individual WhatsApp chats with rich visualizations, plus a **RAG-based AI system** for natural-language queries over conversation history. | `Python` `RAG` `NLP` | [Repo](https://github.com/Surajvthakur/WhatsApp-Chat-Analyzer) · [Live Demo](https://whats-app-chat-analyzer-hazel.vercel.app) |
+| **[github-analysis](https://github.com/Surajvthakur/github-analysis)** | Interactive GitHub analytics dashboard to explore user profiles, compare developers and repositories, track trending languages, and visualize network graphs. | `Next.js 16` `TypeScript` `Recharts` `vis-network` | [Repo](https://github.com/Surajvthakur/github-analysis) · [Live Demo](https://github-analysis-eight.vercel.app) |
+| **[Telegram-Bot](https://github.com/Surajvthakur/Telegram-Bot)** | Containerized AI Telegram bot backend combining **FastAPI**, **Redis** short-term conversation memory, and persistent **ChromaDB** vector storage via Docker Compose. | `Python` `FastAPI` `Redis` `ChromaDB` `Docker` | [Repo](https://github.com/Surajvthakur/Telegram-Bot) |
+| **[Point-Cloud](https://github.com/Surajvthakur/Point-Cloud)** | Real-time 3D point-cloud visualizer supporting `.ply`, `.pcd`, `.xyz`, and `.obj` files with custom **GLSL shaders**, morph targets, **MediaPipe Hands** tracking, and **Web Audio FFT** reactivity. | `Next.js 16` `React 19` `Three.js` `GLSL` | [Repo](https://github.com/Surajvthakur/Point-Cloud) · [Live Demo](https://point-cloud-smoky.vercel.app) |
+| **[GIT-TUI](https://github.com/Surajvthakur/GIT-TUI)** | Fast terminal-based Git dashboard built in **Rust** for staging, committing, and branching without leaving the command line. | `Rust` `ratatui` `git2` | [Repo](https://github.com/Surajvthakur/GIT-TUI) |
 
 ---
 
-## 🐍 My GitHub Contribution Graph Animation
+## Tech Stack
 
-<div align="center">
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
+| **GenAI & ML/DL** | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6448?style=flat-square) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) |
+| **Data & 3D Viz** | ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) |
+| **Backend & Databases** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
+| **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+
+---
+
+## GitHub Analytics
+
+<!-- Self-hosted instances documented in SELF-HOSTING.md -->
+<p align="center">
+  <a href="https://github.com/Surajvthakur">
+    <img src="https://github-stats-extended-frontend-nu-three.vercel.app/api?username=Surajvthakur&show_icons=true&theme=tokyonight&icon_color=00BFFF&hide_border=true&count_private=true" alt="GitHub Stats" width="48%" />
+  </a>
+  <a href="https://github.com/Surajvthakur">
+    <img src="https://github-stats-extended-frontend-nu-three.vercel.app/api/top-langs/?username=Surajvthakur&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Surajvthakur">
+    <img src="https://streak-stats.demolab.com?user=Surajvthakur&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
+  </a>
+  <a href="https://leetcode.com/u/surajvthakur/">
+    <img src="https://leetcard.jacoblin.cool/surajvthakur?theme=dark&font=Karma" alt="LeetCode Stats" width="48%" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph-roan-eight.vercel.app/graph?username=Surajvthakur&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="96%" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy-gamma-gray.vercel.app/?username=Surajvthakur&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" alt="GitHub Trophies" />
+</p>
+
+---
+
+## Contribution Snake
+
+<!-- Published daily to the `output` branch by .github/workflows/snake.yml -->
+<p align="center">
   <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Surajvthakur/Surajvthakur/output/github-contribution-grid-snake-dark.svg"
-    />
-    <img
-      src="https://raw.githubusercontent.com/Surajvthakur/Surajvthakur/output/github-contribution-grid-snake.svg"
-      alt="Snake animation of Suraj Thakur's GitHub contribution graph"
-    />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Surajvthakur/Surajvthakur/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Surajvthakur/Surajvthakur/output/github-contribution-grid-snake.svg" />
+    <img alt="Snake animation of Suraj Thakur's GitHub contribution graph" src="https://raw.githubusercontent.com/Surajvthakur/Surajvthakur/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
-</div>
-
----
-
-<!-- SELF-HOST (2): github-profile-trophy — see swap guide above -->
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img 
-    src="https://github-profile-trophy-gamma-gray.vercel.app/?username=Surajvthakur&theme=radical&no-frame=true&no-bg=true&margin-w=10" 
-    alt="GitHub Trophies"
-  />
 </p>
 
 ---
 
-<!-- SELF-HOST (3): github-readme-activity-graph — see swap guide above -->
-## Activity Graph
-
 <p align="center">
-  <img src="https://github-readme-activity-graph-roan-eight.vercel.app/graph?username=Surajvthakur&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
-## LeetCode card
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/surajvthakur?theme=dark&font=Karma"/>
-</p>
-
----
-
-## 📬 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/suraj-thakur-087b19282/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:surajvt21@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://x.com/Suraj_Thakur_21" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"/></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Surajvthakur&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views Counter"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,100:0969DA&height=110&section=footer" alt="Footer Banner" width="100%" />
 </p>

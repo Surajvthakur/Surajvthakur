@@ -1,0 +1,53 @@
+name: Update Terminal SVG
+
+on:
+  schedule:
+    # Runs every 12 hours (staggered after snake workflow)
+    - cron: "30 */12 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/scripts/generate_terminal_svg.py"
+      - ".github/workflows/update-terminal.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: terminal-svg-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  update-svg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate theme-adaptive terminal SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python .github/scripts/generate_terminal_svg.py
+
+      - name: Commit and push SVG
+        run: |
+          git config --global user.name 'github-actions[bot]'
+          git config --global user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/profile-terminal.svg
+
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update terminal profile SVG"
+            git pull --rebase --autostash origin main
+            git push
+          else
+            echo "No changes detected in assets/profile-terminal.svg. Skipping commit."
+          fi
