@@ -168,11 +168,11 @@ def build_svg(stats: dict) -> str:
 
     profile_rows = [
         ("Role", "AI &amp; Full-Stack Engineer"),
-        ("Focus", "GenAI · Agentic AI · RAG · Systems"),
-        ("Languages", "Python · TypeScript · Rust · C++ · Java"),
-        ("ML / GenAI", "PyTorch · LangChain · ChromaDB · HF"),
-        ("Web / 3D", "Next.js · FastAPI · Three.js · GLSL"),
-        ("Infra", "Docker · Redis · AWS · GCP · Git"),
+        ("GenAI", "LangChain · LangGraph · RAG · Ollama"),
+        ("Models", "GPT-4o · Groq · HF · RunwayML Gen-3"),
+        ("ML / DL", "PyTorch · TF · Keras · Sklearn · OpenCV"),
+        ("Web", "Python · JS · FastAPI · Next.js · React"),
+        ("Infra", "Qdrant · MongoDB · Docker · K8s · DVC"),
     ]
 
     stat_rows = [

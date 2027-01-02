@@ -129,11 +129,11 @@
 
   <!-- Specs & live stats -->
   <text x="322" y="98" class="key">Role</text><text x="418" y="98" class="sep">:</text><text x="434" y="98" class="val">AI &amp; Full-Stack Engineer</text>
-  <text x="322" y="120" class="key">Focus</text><text x="418" y="120" class="sep">:</text><text x="434" y="120" class="val">GenAI · Agentic AI · RAG · Systems</text>
-  <text x="322" y="142" class="key">Languages</text><text x="418" y="142" class="sep">:</text><text x="434" y="142" class="val">Python · TypeScript · Rust · C++ · Java</text>
-  <text x="322" y="164" class="key">ML / GenAI</text><text x="418" y="164" class="sep">:</text><text x="434" y="164" class="val">PyTorch · LangChain · ChromaDB · HF</text>
-  <text x="322" y="186" class="key">Web / 3D</text><text x="418" y="186" class="sep">:</text><text x="434" y="186" class="val">Next.js · FastAPI · Three.js · GLSL</text>
-  <text x="322" y="208" class="key">Infra</text><text x="418" y="208" class="sep">:</text><text x="434" y="208" class="val">Docker · Redis · AWS · GCP · Git</text>
+  <text x="322" y="120" class="key">GenAI</text><text x="418" y="120" class="sep">:</text><text x="434" y="120" class="val">LangChain · LangGraph · RAG · Ollama</text>
+  <text x="322" y="142" class="key">Models</text><text x="418" y="142" class="sep">:</text><text x="434" y="142" class="val">GPT-4o · Groq · HF · RunwayML Gen-3</text>
+  <text x="322" y="164" class="key">ML / DL</text><text x="418" y="164" class="sep">:</text><text x="434" y="164" class="val">PyTorch · TF · Keras · Sklearn · OpenCV</text>
+  <text x="322" y="186" class="key">Web</text><text x="418" y="186" class="sep">:</text><text x="434" y="186" class="val">Python · JS · FastAPI · Next.js · React</text>
+  <text x="322" y="208" class="key">Infra</text><text x="418" y="208" class="sep">:</text><text x="434" y="208" class="val">Qdrant · MongoDB · Docker · K8s · DVC</text>
   <line x1="322" y1="230" x2="848" y2="230" class="divider"/>
   <text x="322" y="252" class="key-alt">Uptime</text><text x="418" y="252" class="sep">:</text><text x="434" y="252" class="val">3y 7m on GitHub</text>
   <text x="322" y="274" class="key-alt">Repos</text><text x="418" y="274" class="sep">:</text><text x="434" y="274" class="val">38 original  (39 public)</text>
