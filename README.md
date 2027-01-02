@@ -41,13 +41,12 @@
 
 ## GitHub Analytics
 
-<!-- Self-hosted instances documented in SELF-HOSTING.md -->
 <p align="center">
   <a href="https://github.com/Surajvthakur">
-    <img src="https://github-stats-extended-frontend-nu-three.vercel.app/api?username=Surajvthakur&show_icons=true&theme=tokyonight&icon_color=00BFFF&hide_border=true&count_private=true" alt="GitHub Stats" width="48%" />
+    <img src="https://github-stats-extended.vercel.app/api?username=Surajvthakur&show_icons=true&theme=tokyonight&icon_color=00BFFF&hide_border=true" alt="GitHub Stats" width="48%" />
   </a>
   <a href="https://github.com/Surajvthakur">
-    <img src="https://github-stats-extended-frontend-nu-three.vercel.app/api/top-langs/?username=Surajvthakur&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Surajvthakur&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
   </a>
 </p>
 
@@ -61,11 +60,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph-roan-eight.vercel.app/graph?username=Surajvthakur&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="96%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy-gamma-gray.vercel.app/?username=Surajvthakur&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" alt="GitHub Trophies" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Surajvthakur&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="96%" />
 </p>
 
 ---
